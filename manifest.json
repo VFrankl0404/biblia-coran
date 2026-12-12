@@ -1,0 +1,17 @@
+{
+  "name": "Biblia y Corán en paralelo",
+  "short_name": "Biblia y Corán",
+  "description": "Estudia en paralelo la Biblia católica y el Corán: relatos ilustrados, textos originales y citas exactas.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16203d",
+  "theme_color": "#16203d",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
